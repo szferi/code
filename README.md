@@ -11,6 +11,7 @@ synced automatically when a post is published.
 ## Posts
 
 - **[learning-data-schedule](https://szferi.com/learning-data-schedule)** — `drift.py`, `forgetting.py`, `spectrum.py`
+- **[learning-supervision](https://szferi.com/learning-supervision)** — `collapse.py`, `spectrum.py`
 
 The genuine simulations are `*/drift.py` (online-vs-retrain under concept drift)
 and `*/collapse.py` (neural collapse vs. the supervision signal); the other
