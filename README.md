@@ -1,33 +1,32 @@
-# szferi.com — figure & simulation code
+# szferi.com — simulation & analysis code
 
-Reproducible Python behind the figures and simulations in posts on
-[szferi.com](https://szferi.com). Each directory matches one post's slug; the scripts that
-run a genuine simulation are noted below. This repository is **code only** — no
-article text, rendered figures, or source PDFs.
+Reproducible Python behind the simulations and analyses in posts on
+[szferi.com](https://szferi.com). Each directory matches one post's slug. This repository is
+**code only** — no article text, rendered figures, or source PDFs.
 
-The canonical source is a private content repository; this public mirror is
-synced automatically when a post is published.
+Every script here runs a genuine simulation or analysis; purely illustrative or
+schematic figure generators are kept in the private source repository and are not
+mirrored. The canonical source is that private content repository; this public
+mirror is synced automatically when a post is published.
 
 ## Posts
 
-- **[learning-data-schedule](https://szferi.com/learning-data-schedule)** — `drift.py`, `forgetting.py`, `spectrum.py`
-- **[learning-supervision](https://szferi.com/learning-supervision)** — `collapse.py`, `spectrum.py`
+This list is generated: a post appears here when it is published and its scripts opt in,
+and disappears when they stop. Nothing in this file is maintained by hand.
 
-The genuine simulations are `*/drift.py` (online-vs-retrain under concept drift)
-and `*/collapse.py` (neural collapse vs. the supervision signal); the other
-scripts draw illustrative or schematic figures.
+_No companion code is currently published._
 
 ## Running
 
 ```sh
 pip install -r requirements.txt          # numpy + matplotlib
-python learning-data-schedule/drift.py   # writes the .svg next to the script
+python learning-without-a-finish-line/drift.py   # writes the .svg next to the script
 ```
 
 or, with [uv](https://docs.astral.sh/uv/), no install step:
 
 ```sh
-uv run --with numpy --with matplotlib python learning-data-schedule/drift.py
+uv run --with numpy --with matplotlib python learning-without-a-finish-line/drift.py
 ```
 
 Set `FIG_PNG=1` to also emit a PNG preview. Outputs (`*.svg`, `*.png`) are
